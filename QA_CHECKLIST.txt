@@ -1,0 +1,23 @@
+REBECCA LMS V3 FINAL QA
+
+FIXED
+[PASS] SC07 branching no longer jumps into assessment
+[PASS] Correct branch SC08C now continues to SC09 debrief
+[PASS] SC08A/SC08B retry returns to SC07
+[PASS] Learner-facing course is normalized to 13 screens
+[PASS] Screen progress uses 13-screen count
+[PASS] Assessment is identified by SC10, not array index
+[PASS] Reflection is identified by SC11, not array index
+[PASS] Summary and completion follow SC12 -> SC13
+[PASS] Demo login no longer references an undefined state object
+[PASS] Progress table reports 13 learner screens
+[PASS] Inactive users cannot sign in
+[PASS] New demo email creates a learner profile locally
+
+NOT YET PRODUCTION
+[TODO] Supabase Auth
+[TODO] Persistent database
+[TODO] RLS policies
+[TODO] Server-side role enforcement
+[TODO] Secure password reset
+[TODO] Production security review

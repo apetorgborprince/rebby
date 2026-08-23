@@ -1,0 +1,18 @@
+ADMIN DATABASE V1 QA
+
+[PASS] Admin can read profiles from Supabase
+[PASS] Admin can create Teacher/Learner accounts
+[PASS] Admin can assign role and class
+[PASS] Admin can activate/deactivate users
+[PASS] Admin can read courses from Supabase
+[PASS] Admin can create courses in Supabase
+[PASS] Admin operations rely on RLS rather than browser-only permissions
+[PASS] Admin session is preserved while creating another account
+
+NEXT
+[TODO] Course enrollment UI
+[TODO] Module/lesson authoring
+[TODO] Assessment persistence
+[TODO] Teacher analytics
+[TODO] Password reset/account recovery
+[TODO] Final RLS/security review

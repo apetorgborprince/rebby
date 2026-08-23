@@ -1,0 +1,15 @@
+FULL DATABASE V2.1 QA
+
+[FIXED] Administration navigation function restored
+[FIXED] Admin page can open from sidebar
+[PASS] Supabase authentication remains enabled
+[PASS] Admin user management functions retained
+[PASS] Course management retained
+[PASS] Course assignment retained
+[PASS] Module management retained
+[PASS] Teacher analytics retained
+[PASS] Assessment persistence retained
+[PASS] Progress synchronization retained
+
+IMPORTANT
+A browser refresh cannot delete Supabase tables. If the dashboard appears empty, check the Supabase Table Editor directly before running any schema SQL.

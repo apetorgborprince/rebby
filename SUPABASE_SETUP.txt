@@ -1,0 +1,13 @@
+SUPABASE SETUP — DO THIS BEFORE RUNNING THE LMS
+
+1. Open config.js.
+2. Find:
+   publishableKey: "PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE"
+3. In Supabase go to Settings → API Keys.
+4. Copy the PUBLISHABLE KEY (not the Secret key).
+5. Paste it between the quotes in config.js.
+6. Save the file.
+7. Open the LMS.
+8. Sign in using the Supabase Authentication account you already created.
+
+NEVER paste sb_secret_... or service_role credentials into the website.
